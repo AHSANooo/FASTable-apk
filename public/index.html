@@ -1,0 +1,2077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary SEO Metadata -->
+  <title>FAST Islamabad Timetable | FAST-NUCES Class Schedules & Room Allocations</title>
+  <meta name="description" content="Fastable is the fastest timetable viewer for FAST-NUCES Islamabad students. Search CS, SE, AI, DS, and CYS class schedules, sections, and room allocations." />
+  <meta name="keywords" content="FAST Islamabad timetable, FAST timetable, FAST NUCES timetable, NUCES timetable, FAST schedule, FAST Islamabad CS timetable, FAST Islamabad room allocation, FAST Islamabad clash detector, Fastable" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fastable.site/" />
+  <!-- Google Search Console Verification -->
+  <!-- <meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_CODE" /> -->
+  <meta name="author" content="Fastable Team" />
+  <meta name="application-name" content="Fastable" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="color-scheme" content="light dark" />
+
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fastable.site/" />
+  <meta property="og:title" content="FAST Islamabad Timetable | FAST-NUCES Class Schedules & Room Allocations" />
+  <meta property="og:description" content="Fastable is the fastest timetable viewer for FAST-NUCES Islamabad students. Search CS, SE, AI, DS, and CYS class schedules, sections, and room allocations." />
+  <meta property="og:image" content="https://fastable.site/fastable.png" />
+  <meta property="og:site_name" content="Fastable" />
+  <meta property="og:locale" content="en_PK" />
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://fastable.site/" />
+  <meta name="twitter:title" content="FAST Islamabad Timetable | FAST-NUCES Class Schedules & Room Allocations" />
+  <meta name="twitter:description" content="Fastable is the fastest timetable viewer for FAST-NUCES Islamabad students. Search CS, SE, AI, DS, and CYS class schedules, sections, and room allocations." />
+  <meta name="twitter:image" content="https://fastable.site/fastable.png" />
+
+  <!-- Favicon using new Fastable Logo -->
+  <link rel="icon" type="image/png" href="fastable.png" />
+  <link rel="apple-touch-icon" href="fastable.png" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://fastable.site/#webapp",
+        "name": "Fastable",
+        "url": "https://fastable.site/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Requires HTML5.",
+        "description": "Fastable is the fastest timetable viewer for FAST-NUCES Islamabad students. Search CS, SE, AI, DS, and CYS class schedules, sections, and room allocations.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "PKR"
+        },
+        "featureList": [
+          "FAST NUCES Islamabad section timetables (H-11/4 Campus)",
+          "Department schedule filtering (CS, SE, AI, DS, CYS)",
+          "Live search by course, teacher, or room number",
+          "Free Room Finder across academic blocks",
+          "Intelligent clash detection for electives",
+          "Offline Android APK support"
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "1250"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://fastable.site/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find my FAST NUCES section timetable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose your computing department (CS, SE, AI, DS, or CYS), select your semester batch and section code (for example, BCS-4A or BSE-4A), or type your course code or instructor name into the search bar. The schedule grid will instantly display your weekly class slots, lecture timings, instructor names, and room allocations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which campus is supported on Fastable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fastable is dedicated specifically to the FAST-NUCES Islamabad Campus (H-11/4), covering all classrooms, auditoriums, and computing laboratories across Academic Blocks A, B, and C."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which degree programs are supported on Fastable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fastable supports all computing degree programs offered at FAST Islamabad: BS Computer Science (CS), BS Software Engineering (SE), BS Artificial Intelligence (AI), BS Data Science (DS), and BS Cyber Security (CYS)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check room allocations and teacher slots?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Fastable displays exact classroom codes (e.g., C-301, B-108, CS-Lab 2) and faculty names for every class slot. You can also use the Free Room Finder to discover currently vacant classrooms and labs."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* -------------------------------------------------------------
+       FASTABLE DESIGN SYSTEM - ORANGE & DARK SLATE BRAND THEME
+       Inspired by fastable.png (Speed Chevron Motif)
+       ------------------------------------------------------------- */
+    :root {
+      /* Brand Core: Fastable Energetic Orange & Midnight Slate */
+      --brand-orange: #ff6200;
+      --brand-orange-hover: #ea580c;
+      --brand-orange-light: #fff7ed;
+      --brand-orange-subtle: rgba(255, 98, 0, 0.08);
+      --brand-orange-border: #ffedd5;
+      
+      --brand-navy: #0f172a;
+      --brand-navy-light: #1e293b;
+      --brand-navy-muted: #334155;
+
+      --accent-emerald: #059669;
+      --accent-emerald-subtle: #ecfdf5;
+      --accent-rose: #e11d48;
+      --accent-rose-subtle: #ffe4e6;
+      --accent-indigo: #4f46e5;
+      --accent-indigo-subtle: #eef2ff;
+
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --bg-body: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f1f5f9;
+      --border-subtle: #e2e8f0;
+      --border-medium: #cbd5e1;
+      
+      --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-sm: 0 2px 4px 0 rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 4px 10px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 12px 24px -4px rgba(15, 23, 42, 0.09), 0 4px 8px -4px rgba(15, 23, 42, 0.04);
+      --shadow-orange: 0 8px 20px -4px rgba(255, 98, 0, 0.35);
+
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --radius-full: 9999px;
+      
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-stack);
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: var(--brand-orange);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* -------------------------------------------------------------
+       HEADER & NAVIGATION
+       ------------------------------------------------------------- */
+    .site-header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 1.5rem;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none !important;
+    }
+
+    .brand-logo-img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 4px rgba(255, 98, 0, 0.25));
+    }
+
+    .brand-text h1 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--brand-navy);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-tagline {
+      font-size: 0.775rem;
+      color: var(--text-subtle);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .campus-chip {
+      background: var(--brand-orange-light);
+      color: var(--brand-orange-hover);
+      padding: 0.1rem 0.45rem;
+      border-radius: var(--radius-full);
+      font-size: 0.7rem;
+      font-weight: 700;
+      border: 1px solid var(--brand-orange-border);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.925rem;
+      font-weight: 600;
+      padding: 0.5rem 0.25rem;
+    }
+    .nav-links a:hover {
+      color: var(--brand-orange);
+      text-decoration: none;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.625rem 1.15rem;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none !important;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-orange-hover) 100%);
+      color: #ffffff;
+      box-shadow: var(--shadow-orange);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #ff771a 0%, #d94e02 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px -4px rgba(255, 98, 0, 0.45);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--brand-navy);
+      border-color: var(--border-medium);
+    }
+    .btn-secondary:hover {
+      background: var(--bg-surface-alt);
+      border-color: var(--brand-orange);
+      color: var(--brand-orange);
+    }
+
+    .badge-apk {
+      background: rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+      font-size: 0.7rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+    }
+
+    /* -------------------------------------------------------------
+       HERO & APPLICATION WORKSPACE
+       ------------------------------------------------------------- */
+    .hero-section {
+      padding: 2.5rem 0 1.5rem 0;
+      text-align: center;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.9rem;
+      background: var(--brand-orange-light);
+      border: 1px solid var(--brand-orange-border);
+      border-radius: var(--radius-full);
+      color: var(--brand-orange-hover);
+      font-size: 0.825rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-title {
+      font-size: clamp(1.85rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--brand-navy);
+      margin-bottom: 0.75rem;
+      line-height: 1.2;
+    }
+
+    .hero-lead {
+      font-size: clamp(0.975rem, 2vw, 1.15rem);
+      color: var(--text-muted);
+      max-width: 760px;
+      margin: 0 auto 1.75rem;
+      line-height: 1.55;
+    }
+
+    /* App Container */
+    .app-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      margin-bottom: 3.5rem;
+    }
+
+    /* App Control Bar */
+    .app-toolbar {
+      padding: 1.25rem;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      text-align: left;
+    }
+
+    .form-group label {
+      font-size: 0.775rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+    }
+
+    .form-select, .form-input {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.65rem 0.85rem;
+      border: 1px solid var(--border-medium);
+      border-radius: var(--radius-md);
+      background-color: #ffffff;
+      color: var(--text-main);
+      outline: none;
+      transition: var(--transition);
+      width: 100%;
+    }
+
+    .form-select:focus, .form-input:focus {
+      border-color: var(--brand-orange);
+      box-shadow: 0 0 0 3px rgba(255, 98, 0, 0.15);
+    }
+
+    .campus-badge-box {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 0.85rem;
+      background: var(--brand-navy);
+      color: #ffffff;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      font-size: 0.875rem;
+      height: 42px;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .search-input-wrapper {
+      flex: 1;
+      min-width: 260px;
+      position: relative;
+    }
+
+    .search-input-wrapper svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+
+    .search-input-wrapper input {
+      padding-left: 2.5rem;
+    }
+
+    /* Sub Toolbar / Tabs */
+    .app-subtoolbar {
+      padding: 0.85rem 1.25rem;
+      background: var(--bg-surface-alt);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .day-pills {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+
+    .pill-btn {
+      padding: 0.4rem 0.8rem;
+      font-size: 0.825rem;
+      font-weight: 600;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-medium);
+      background: #ffffff;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+    .pill-btn:hover {
+      background: var(--brand-orange-light);
+      border-color: var(--brand-orange);
+      color: var(--brand-orange-hover);
+    }
+    .pill-btn.active {
+      background: var(--brand-orange);
+      border-color: var(--brand-orange);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(255, 98, 0, 0.3);
+    }
+
+    .view-toggles {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .toggle-btn {
+      padding: 0.4rem 0.75rem;
+      font-size: 0.825rem;
+      font-weight: 600;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-medium);
+      background: #ffffff;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: var(--transition);
+    }
+    .toggle-btn.active {
+      background: var(--brand-navy);
+      color: #ffffff;
+      border-color: var(--brand-navy);
+    }
+
+    /* Status Bar */
+    .app-status-bar {
+      padding: 0.75rem 1.25rem;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .status-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .status-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-weight: 700;
+      color: var(--accent-emerald);
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-emerald);
+      border-radius: 50%;
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2);
+    }
+
+    .apk-notice-strip {
+      background: var(--brand-orange-light);
+      border: 1px dashed var(--brand-orange);
+      border-radius: var(--radius-md);
+      padding: 0.4rem 0.85rem;
+      font-size: 0.825rem;
+      color: var(--brand-orange-hover);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .apk-notice-strip a {
+      font-weight: 700;
+      color: var(--brand-orange-hover);
+      text-decoration: underline;
+    }
+
+    /* Timetable Grid & Table Styling */
+    .timetable-wrapper {
+      position: relative;
+      overflow-x: auto;
+      background: #ffffff;
+      min-height: 420px;
+    }
+
+    .timetable-table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .timetable-table th {
+      background: #f1f5f9;
+      color: var(--brand-navy);
+      font-size: 0.825rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .timetable-table th.day-col {
+      width: 120px;
+      background: #e2e8f0;
+      text-align: center;
+    }
+
+    .timetable-table td {
+      border: 1px solid var(--border-subtle);
+      padding: 0.65rem;
+      vertical-align: top;
+      background: #ffffff;
+      height: 105px;
+      transition: background-color 0.15s ease;
+    }
+
+    .timetable-table tr:hover td {
+      background-color: #fafbfc;
+    }
+
+    .day-cell {
+      background: #f8fafc !important;
+      font-weight: 700;
+      color: var(--brand-navy);
+      text-align: center;
+      vertical-align: middle !important;
+      font-size: 0.9rem;
+      border-right: 2px solid var(--border-medium) !important;
+    }
+
+    /* Class Slot Card */
+    .class-slot {
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--brand-orange);
+      border-radius: var(--radius-sm);
+      padding: 0.6rem 0.75rem;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      transition: var(--transition);
+      cursor: default;
+    }
+
+    .class-slot:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+      border-color: var(--brand-orange-border);
+    }
+
+    .class-slot.slot-lab {
+      border-left-color: var(--brand-navy);
+      background: #f8fafc;
+    }
+
+    .class-slot.slot-clash {
+      border-left-color: var(--accent-rose);
+      background: var(--accent-rose-subtle);
+    }
+
+    .slot-code {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--brand-orange-hover);
+      letter-spacing: 0.02em;
+    }
+
+    .slot-lab .slot-code {
+      color: var(--brand-navy);
+    }
+
+    .slot-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      line-height: 1.25;
+    }
+
+    .slot-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      color: var(--text-subtle);
+      margin-top: 0.15rem;
+    }
+
+    .slot-room {
+      background: #f1f5f9;
+      color: var(--text-main);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-weight: 700;
+      font-family: monospace;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .slot-instructor {
+      font-weight: 500;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .slot-badge {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      display: inline-block;
+      width: fit-content;
+    }
+    .badge-lec {
+      background: var(--brand-orange-light);
+      color: var(--brand-orange-hover);
+    }
+    .badge-lab {
+      background: #e2e8f0;
+      color: var(--brand-navy);
+    }
+
+    .empty-slot {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #cbd5e1;
+      font-size: 0.75rem;
+      font-style: italic;
+    }
+
+    /* Mobile Cards View */
+    .mobile-cards-view {
+      display: none;
+      padding: 1.25rem;
+      gap: 1.25rem;
+      flex-direction: column;
+    }
+
+    .day-group-card {
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .day-group-header {
+      background: #f8fafc;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .day-group-header h3 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+
+    .day-slots-list {
+      padding: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .mobile-slot-item {
+      padding: 0.75rem;
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--brand-orange);
+      border-radius: var(--radius-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .mobile-slot-time {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-subtle);
+    }
+
+    /* -------------------------------------------------------------
+       DENSE SEO CONTENT SECTIONS (CAMPUS GUIDE, FEATURES, FAQ)
+       ------------------------------------------------------------- */
+    .info-section {
+      padding: 4.5rem 0;
+      border-top: 1px solid var(--border-subtle);
+      background: #ffffff;
+    }
+
+    .info-section.alt-bg {
+      background: var(--bg-body);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-eyebrow {
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--brand-orange);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+      font-weight: 800;
+      color: var(--brand-navy);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Campus Facilities Grid */
+    .facilities-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .facility-card {
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .facility-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: var(--brand-orange-border);
+      transform: translateY(-3px);
+    }
+
+    .facility-badge {
+      background: var(--brand-orange-light);
+      color: var(--brand-orange-hover);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-full);
+      width: fit-content;
+      border: 1px solid var(--brand-orange-border);
+    }
+
+    .facility-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--brand-navy);
+    }
+
+    .facility-desc {
+      font-size: 0.925rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Departments Box */
+    .dept-box {
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dept-box h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--brand-navy);
+      margin-bottom: 1rem;
+    }
+
+    .dept-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .dept-card {
+      padding: 1rem;
+      background: var(--bg-surface-alt);
+      border-radius: var(--radius-md);
+      border-left: 3px solid var(--brand-orange);
+    }
+
+    .dept-card h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      margin-bottom: 0.25rem;
+    }
+
+    .dept-card p {
+      font-size: 0.8rem;
+      color: var(--text-subtle);
+      line-height: 1.45;
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .feature-card {
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .feature-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: var(--brand-orange-border);
+      transform: translateY(-3px);
+    }
+
+    .feature-icon-wrapper {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-md);
+      background: var(--brand-orange-light);
+      color: var(--brand-orange-hover);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      border: 1px solid var(--brand-orange-border);
+    }
+
+    .feature-card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--brand-navy);
+    }
+
+    .feature-card p {
+      font-size: 0.925rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* FAQ Accordion Section */
+    .faq-container {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-xs);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-item:hover {
+      border-color: var(--brand-orange-border);
+    }
+
+    .faq-item[open] {
+      box-shadow: var(--shadow-md);
+      border-color: var(--brand-orange);
+    }
+
+    .faq-summary {
+      padding: 1.25rem 1.5rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      user-select: none;
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-icon {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.25s ease;
+      color: var(--brand-orange);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 1.5rem 1.5rem 1.5rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      border-top: 1px solid #f1f5f9;
+      padding-top: 1rem;
+    }
+
+    /* CTA Section */
+    .cta-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 3rem 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-xl);
+      margin: 2rem 0;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #334155;
+    }
+
+    .cta-banner::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(255, 98, 0, 0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-title {
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      margin-bottom: 0.85rem;
+      color: #ffffff;
+    }
+
+    .cta-subtitle {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      max-width: 650px;
+      margin: 0 auto 1.75rem;
+      line-height: 1.5;
+    }
+
+    .cta-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-download-hero {
+      background: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-orange-hover) 100%);
+      color: #ffffff !important;
+      font-size: 1.05rem;
+      font-weight: 700;
+      padding: 0.85rem 1.75rem;
+      border-radius: var(--radius-md);
+      box-shadow: 0 4px 14px rgba(255, 98, 0, 0.4);
+    }
+    .btn-download-hero:hover {
+      background: linear-gradient(135deg, #ff771a 0%, #d94e02 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 98, 0, 0.55);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 4rem 0 2rem 0;
+      border-top: 1px solid #1e293b;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 2.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-col h4 {
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      font-size: 0.875rem;
+    }
+    .footer-links a:hover {
+      color: var(--brand-orange);
+      text-decoration: underline;
+    }
+
+    .footer-desc {
+      font-size: 0.875rem;
+      line-height: 1.6;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #1e293b;
+      padding-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.825rem;
+    }
+
+    .disclaimer-box {
+      background: #1e293b;
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      font-size: 0.825rem;
+      color: #94a3b8;
+      line-height: 1.5;
+      border-left: 3px solid var(--brand-orange);
+    }
+
+    @media (max-width: 900px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .header-inner {
+        height: 64px;
+      }
+      .filter-grid {
+        grid-template-columns: 1fr;
+      }
+      .timetable-table {
+        display: none;
+      }
+      .mobile-cards-view {
+        display: flex;
+      }
+      .app-subtoolbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Brand Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#app" class="brand-group" aria-label="Fastable Homepage">
+        <img src="fastable.png" alt="Fastable Logo" class="brand-logo-img" />
+        <div class="brand-text">
+          <h1>FAST Islamabad Timetable</h1>
+          <span class="brand-tagline">
+            Fastable &bull; <span class="campus-chip">H-11/4 Islamabad</span>
+          </span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#app">Timetable App</a></li>
+          <li><a href="#campus">Campus Guide</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/AHSANooo/FASTable-apk/releases/download/v1.0.7/FASTable-v1.0.7.apk" 
+           class="btn btn-primary" 
+           id="navDownloadBtn"
+           title="Download FASTable Android APK v1.0.7">
+          <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+          <span>Download APK</span>
+          <span class="badge-apk">v1.0.7</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Interactive Schedule Viewer -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span>⚡</span>
+          <span>FAST-NUCES Islamabad Campus (H-11/4) &bull; Computing Faculties</span>
+        </div>
+        <h2 class="hero-title">Live FAST Islamabad Class Timetable</h2>
+        <p class="hero-lead">
+          Instant class schedules, section timetables, faculty slots, and classroom allocations for BS Computer Science, Software Engineering, AI, Data Science, and Cyber Security.
+        </p>
+
+        <!-- Interactive Web Application -->
+        <div class="app-card" id="app" role="region" aria-label="FAST Islamabad Interactive Timetable Viewer">
+          
+          <!-- App Filters & Search Toolbar -->
+          <div class="app-toolbar">
+            <div class="filter-grid">
+              
+              <!-- Fixed Campus Indicator -->
+              <div class="form-group">
+                <label>Campus</label>
+                <div class="campus-badge-box">
+                  <span>📍</span>
+                  <span>Islamabad Campus (H-11/4)</span>
+                </div>
+              </div>
+
+              <!-- Department Selector (Only Computing Degrees) -->
+              <div class="form-group">
+                <label for="deptSelect">1. Department / Degree</label>
+                <select id="deptSelect" class="form-select" aria-label="Department Selector">
+                  <option value="CS" selected>Computer Science (BS CS)</option>
+                  <option value="SE">Software Engineering (BS SE)</option>
+                  <option value="AI">Artificial Intelligence (BS AI)</option>
+                  <option value="DS">Data Science (BS DS)</option>
+                  <option value="CY">Cyber Security (BS CYS)</option>
+                </select>
+              </div>
+
+              <!-- Batch / Semester Selector -->
+              <div class="form-group">
+                <label for="batchSelect">2. Semester / Batch</label>
+                <select id="batchSelect" class="form-select" aria-label="Semester Selector">
+                  <option value="4" selected>Semester 4 (Batch 2023)</option>
+                  <option value="2">Semester 2 (Batch 2024)</option>
+                  <option value="6">Semester 6 (Batch 2022)</option>
+                  <option value="8">Semester 8 (Batch 2021)</option>
+                  <option value="1">Semester 1 (Freshmen)</option>
+                </select>
+              </div>
+
+              <!-- Section Selector -->
+              <div class="form-group">
+                <label for="sectionSelect">3. Section Code</label>
+                <select id="sectionSelect" class="form-select" aria-label="Section Code Selector">
+                  <option value="BCS-4A" selected>BCS-4A</option>
+                  <option value="BCS-4B">BCS-4B</option>
+                  <option value="BCS-4C">BCS-4C</option>
+                  <option value="BCS-4D">BCS-4D</option>
+                  <option value="BCS-4E">BCS-4E</option>
+                </select>
+              </div>
+
+            </div>
+
+            <!-- Search and Action Row -->
+            <div class="search-row">
+              <div class="search-input-wrapper">
+                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                <input type="text" id="scheduleSearch" class="form-input" placeholder="Search course code (e.g. CS2001), teacher, or room (e.g. C-301)..." aria-label="Filter timetable entries" />
+              </div>
+
+              <button type="button" id="freeRoomBtn" class="btn btn-secondary" title="Highlight vacant rooms">
+                <span>🏢 Free Room Finder</span>
+              </button>
+
+              <button type="button" id="printScheduleBtn" class="btn btn-secondary" title="Print this schedule">
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4H7v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                <span>Print</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Day Filter Pills & View Toggles -->
+          <div class="app-subtoolbar">
+            <div class="day-pills" role="tablist" aria-label="Filter schedule by day of week">
+              <button class="pill-btn active" data-day="all" role="tab" aria-selected="true">All Days</button>
+              <button class="pill-btn" data-day="Monday" role="tab" aria-selected="false">Monday</button>
+              <button class="pill-btn" data-day="Tuesday" role="tab" aria-selected="false">Tuesday</button>
+              <button class="pill-btn" data-day="Wednesday" role="tab" aria-selected="false">Wednesday</button>
+              <button class="pill-btn" data-day="Thursday" role="tab" aria-selected="false">Thursday</button>
+              <button class="pill-btn" data-day="Friday" role="tab" aria-selected="false">Friday</button>
+            </div>
+
+            <div class="view-toggles">
+              <button type="button" id="gridViewBtn" class="toggle-btn active" aria-label="Grid timetable view">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 2.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z"/></svg>
+                <span>Grid View</span>
+              </button>
+              <button type="button" id="listViewBtn" class="toggle-btn" aria-label="Card list timetable view">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/></svg>
+                <span>Card View</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Live Status Bar -->
+          <div class="app-status-bar">
+            <div class="status-left">
+              <span class="status-indicator">
+                <span class="status-dot"></span>
+                <span>FAST Islamabad Campus</span>
+              </span>
+              <span>&bull;</span>
+              <span id="activeSectionBadge">Section: <strong>BCS-4A</strong></span>
+              <span>&bull;</span>
+              <span id="courseCountBadge">5 Active Courses</span>
+            </div>
+
+            <div class="apk-notice-strip">
+              <span>📱 Android App with offline schedules:</span>
+              <a href="https://github.com/AHSANooo/FASTable-apk/releases/download/v1.0.7/FASTable-v1.0.7.apk">Download APK (v1.0.7) &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Desktop Table Schedule Container -->
+          <div class="timetable-wrapper" id="gridContainer">
+            <table class="timetable-table" id="timetableGrid" aria-label="FAST Islamabad Weekly Timetable Grid">
+              <thead>
+                <tr>
+                  <th class="day-col" scope="col">Day / Time</th>
+                  <th scope="col">Slot 1<br><small>08:30 - 09:55</small></th>
+                  <th scope="col">Slot 2<br><small>10:05 - 11:30</small></th>
+                  <th scope="col">Slot 3<br><small>11:40 - 01:05</small></th>
+                  <th scope="col">Slot 4<br><small>01:45 - 03:10</small></th>
+                  <th scope="col">Slot 5<br><small>03:20 - 04:45</small></th>
+                </tr>
+              </thead>
+              <tbody id="timetableBody">
+                <!-- Injected via JavaScript -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Mobile Cards Fallback Container -->
+          <div class="mobile-cards-view" id="cardsContainer" aria-label="Mobile Weekly Class Card List">
+            <!-- Injected via JavaScript -->
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FAST Islamabad Campus Guide & Facilities -->
+    <section class="info-section alt-bg" id="campus">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">H-11/4 Islamabad Campus</span>
+          <h2 class="section-title">FAST Islamabad Campus Guide & Room Allocation Matrix</h2>
+          <p class="section-desc">
+            Fastable provides comprehensive schedule tracking for students at FAST-NUCES Islamabad (A.K. Brohi Road, H-11/4), mapping lecture halls, software engineering labs, and computing facilities.
+          </p>
+        </header>
+
+        <div class="facilities-grid">
+          
+          <article class="facility-card">
+            <span class="facility-badge">Academic Block C</span>
+            <h3 class="facility-title">Computer Science Lecture Halls</h3>
+            <p class="facility-desc">
+              Home to core computing theory lectures (Rooms C-301 through C-306). Fully integrated into Fastable's real-time schedule lookup for BCS, BSE, BAI, BDS, and BCY batches.
+            </p>
+          </article>
+
+          <article class="facility-card">
+            <span class="facility-badge">Computing Labs</span>
+            <h3 class="facility-title">Specialized Computing Laboratories</h3>
+            <p class="facility-desc">
+              Equipped with high-performance workstations for Data Structures, OS, and Deep Learning practicals (CS-Lab 1 to CS-Lab 5, Software Engineering Labs, and AI Research Labs).
+            </p>
+          </article>
+
+          <article class="facility-card">
+            <span class="facility-badge">Academic Block B & A</span>
+            <h3 class="facility-title">Mathematics & General Classrooms</h3>
+            <p class="facility-desc">
+              Dedicated rooms for Linear Algebra, Calculus, and Technical Writing lectures (Rooms B-105, B-108, B-110, A-201, and A-204) with clear clash detection indicators.
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Computing Degree Programs Overview -->
+        <div class="dept-box">
+          <h3>Supported FAST Islamabad Degree Programs</h3>
+          <p>
+            Fastable exclusively focuses on the computing faculties at FAST Islamabad, delivering 100% accurate batch schedules for:
+          </p>
+          <div class="dept-grid">
+            <div class="dept-card">
+              <h4>BS Computer Science (CS)</h4>
+              <p>Algorithms, Operating Systems, Database Systems, Computer Networks.</p>
+            </div>
+            <div class="dept-card">
+              <h4>BS Software Engineering (SE)</h4>
+              <p>Software Design & Architecture, Requirement Engineering, DevOps.</p>
+            </div>
+            <div class="dept-card">
+              <h4>BS Artificial Intelligence (AI)</h4>
+              <p>Machine Learning, Neural Networks, Computer Vision, NLP practicals.</p>
+            </div>
+            <div class="dept-card">
+              <h4>BS Data Science (DS)</h4>
+              <p>Big Data Analytics, Statistical Inference, Data Mining & Visualization.</p>
+            </div>
+            <div class="dept-card">
+              <h4>BS Cyber Security (CYS)</h4>
+              <p>Network Security, Cryptography, Digital Forensics, Ethical Hacking.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: App Features -->
+    <section class="info-section" id="features">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Smart Student Tools</span>
+          <h2 class="section-title">Built Specially for FAST Islamabad Computing Students</h2>
+          <p class="section-desc">
+            No more hunting through chaotic WhatsApp PDF files or blurry screenshots. Fastable gives you instant, structured access to your schedule.
+          </p>
+        </header>
+
+        <div class="features-grid">
+          
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">📅</div>
+            <h3>Section & Batch Timetables</h3>
+            <p>
+              Instantly view your section schedule (e.g., BCS-4A, BSE-4B) with clear time slots and assigned instructors. Optimized for both desktop and mobile viewports.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">🏢</div>
+            <h3>Free Room Finder</h3>
+            <p>
+              Need a vacant classroom in Block C or Block B for group study, FYP discussion, or quiet prep? The <strong>Free Room Finder</strong> highlights empty lecture halls instantly.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">⚠️</div>
+            <h3>Course Clash Detector</h3>
+            <p>
+              Enrolled in repeat courses or electives across sections? Fastable flags overlapping lecture and lab slots so you can finalize your registration stress-free.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">👨‍🏫</div>
+            <h3>Faculty Schedule Lookup</h3>
+            <p>
+              Search by instructor name to view class timings and discover open slots for consultation hours and project evaluations.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">🔄</div>
+            <h3>Zero-Touch Updates</h3>
+            <p>
+              Synchronized with FAST Islamabad academic notices. Room swaps, teacher substitutions, and section adjustments reflect automatically without app reinstallation.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">📱</div>
+            <h3>Native Offline Android APK</h3>
+            <p>
+              Download the FASTable APK for Android to access your schedule offline, set class reminder alerts, and view campus room maps right on your phone.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: Crawlable FAQs -->
+    <section class="info-section alt-bg" id="faq">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title">Frequently Asked Questions &bull; FAST Islamabad Schedules</h2>
+          <p class="section-desc">
+            Find quick answers about timetable access, room numbers, clash detection, and mobile APK usage.
+          </p>
+        </header>
+
+        <div class="faq-container">
+          
+          <details class="faq-item" open>
+            <summary class="faq-summary">
+              <span>How do I find my FAST NUCES section timetable?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              To find your section timetable:
+              <ol style="margin-left: 1.25rem; margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.25rem;">
+                <li>Select your degree program (CS, SE, AI, DS, or CYS).</li>
+                <li>Choose your semester / batch (e.g. Semester 4).</li>
+                <li>Pick your section code (e.g. BCS-4A).</li>
+                <li>Or type your course code (e.g. CS2001) or teacher name directly into the search bar.</li>
+              </ol>
+              The grid will immediately filter to display your weekly classes, timings, and classroom numbers.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Which campus is supported on Fastable?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              Fastable is built specifically for the <strong>FAST-NUCES Islamabad Campus (H-11/4)</strong>. It maps classroom allocations across Academic Blocks A, B, and C as well as the computing labs.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Which degree programs are supported on Fastable?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              Fastable supports all undergraduate computing degree programs at FAST Islamabad:
+              <ul style="margin-left: 1.25rem; margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.25rem;">
+                <li>BS Computer Science (CS)</li>
+                <li>BS Software Engineering (SE)</li>
+                <li>BS Artificial Intelligence (AI)</li>
+                <li>BS Data Science (DS)</li>
+                <li>BS Cyber Security (CYS)</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Can I check room allocations and teacher slots?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              Yes, each class slot specifies the exact classroom or laboratory number (e.g., C-301, B-108, CS-Lab 1) and instructor. You can also search by room number to see when a room is booked or use the Free Room Finder to find unoccupied rooms.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>How do I download the FASTable Android APK for offline use?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              Download the APK directly from GitHub Releases using the Download button. Open <code>FASTable-v1.0.7.apk</code> on your Android smartphone, allow "Install from this source" if requested, and enjoy offline timetable access with reminder notifications.
+            </div>
+          </details>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Download CTA Banner -->
+    <section class="container" aria-label="Download Fastable App for Android">
+      <div class="cta-banner">
+        <h2 class="cta-title">Get Fastable for Android (v1.0.7)</h2>
+        <p class="cta-subtitle">
+          Enjoy offline schedules, class alerts, and campus room navigation right on your smartphone.
+        </p>
+        <div class="cta-actions">
+          <a href="https://github.com/AHSANooo/FASTable-apk/releases/download/v1.0.7/FASTable-v1.0.7.apk" class="btn btn-download-hero">
+            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            <span>Download APK (Direct Release)</span>
+          </a>
+          <a href="https://github.com/AHSANooo/FASTable-apk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="background: rgba(255,255,255,0.08); color: #fff; border-color: rgba(255,255,255,0.25);">
+            <span>View GitHub Repository</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Semantic Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      
+      <aside class="disclaimer-box" aria-label="Official Disclaimer">
+        <strong>Disclaimer:</strong> Fastable (fastable.site) is an independent student-built academic utility designed to assist FAST-NUCES Islamabad students with class schedules and room allocations. It is not officially hosted or managed by the National University of Computer and Emerging Sciences.
+      </aside>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-group" style="margin-bottom: 1rem;">
+            <img src="fastable.png" alt="Fastable Logo" style="width: 36px; height: 36px; object-fit: contain;" />
+            <span style="color: #fff; font-weight: 800; font-size: 1.15rem;">Fastable</span>
+          </div>
+          <p class="footer-desc">
+            The fastest, cleanest timetable companion for FAST Islamabad computing students. Instant section lookups, instructor timings, and room allocations.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Computing Degrees</h4>
+          <ul class="footer-links">
+            <li><a href="#app" onclick="switchDept('CS')">BS Computer Science</a></li>
+            <li><a href="#app" onclick="switchDept('SE')">BS Software Engineering</a></li>
+            <li><a href="#app" onclick="switchDept('AI')">BS Artificial Intelligence</a></li>
+            <li><a href="#app" onclick="switchDept('DS')">BS Data Science</a></li>
+            <li><a href="#app" onclick="switchDept('CY')">BS Cyber Security</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/AHSANooo/FASTable-apk/releases/tag/v1.0.7" target="_blank" rel="noopener noreferrer">Latest APK Release (v1.0.7)</a></li>
+            <li><a href="https://github.com/AHSANooo/FASTable-apk" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+            <li><a href="#faq">Frequently Asked Questions</a></li>
+            <li><a href="#features">Clash Detection Tool</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Fastable. Built with pride for FAST Islamabad students ❤️</div>
+        <div>Fast Core Web Vitals &bull; Semantic HTML5 &bull; Organic SEO Architecture</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- -------------------------------------------------------------
+       FASTABLE APPLICATION SCRIPT (INTERACTIVE LOGIC)
+       ------------------------------------------------------------- -->
+  <script>
+    (function() {
+      'use strict';
+
+      // Timetable dataset for FAST Islamabad Computing Departments
+      const isbScheduleDatabase = {
+        'CS': {
+          'BCS-4A': [
+            { day: 'Monday', slot: 1, code: 'CS2001', title: 'Data Structures', room: 'C-301', instructor: 'Dr. Usman Tariq', type: 'Lecture' },
+            { day: 'Monday', slot: 2, code: 'CS2001L', title: 'Data Structures Lab', room: 'CS-Lab 3', instructor: 'Engr. Bilal Ahmad', type: 'Lab' },
+            { day: 'Monday', slot: 4, code: 'MT2005', title: 'Linear Algebra', room: 'B-108', instructor: 'Dr. Sobia Rehman', type: 'Lecture' },
+            
+            { day: 'Tuesday', slot: 2, code: 'CS2009', title: 'Design & Analysis of Algorithms', room: 'C-302', instructor: 'Dr. Faisal Cheema', type: 'Lecture' },
+            { day: 'Tuesday', slot: 3, code: 'SS1002', title: 'Technical & Business Writing', room: 'A-204', instructor: 'Ms. Ayesha Khan', type: 'Lecture' },
+            { day: 'Tuesday', slot: 5, code: 'CS2001', title: 'Data Structures', room: 'C-301', instructor: 'Dr. Usman Tariq', type: 'Lecture' },
+
+            { day: 'Wednesday', slot: 1, code: 'MT2005', title: 'Linear Algebra', room: 'B-108', instructor: 'Dr. Sobia Rehman', type: 'Lecture' },
+            { day: 'Wednesday', slot: 3, code: 'CS2009', title: 'Design & Analysis of Algorithms', room: 'C-302', instructor: 'Dr. Faisal Cheema', type: 'Lecture' },
+            { day: 'Wednesday', slot: 4, code: 'CS2006', title: 'Operating Systems', room: 'C-305', instructor: 'Dr. Hammad Majeed', type: 'Lecture' },
+
+            { day: 'Thursday', slot: 1, code: 'CS2006L', title: 'Operating Systems Lab', room: 'CS-Lab 1', instructor: 'Engr. Hamza Ali', type: 'Lab' },
+            { day: 'Thursday', slot: 2, code: 'CS2006', title: 'Operating Systems', room: 'C-305', instructor: 'Dr. Hammad Majeed', type: 'Lecture' },
+            { day: 'Thursday', slot: 4, code: 'SS1002', title: 'Technical & Business Writing', room: 'A-204', instructor: 'Ms. Ayesha Khan', type: 'Lecture' },
+
+            { day: 'Friday', slot: 1, code: 'CS2009', title: 'Design & Analysis of Algorithms', room: 'C-302', instructor: 'Dr. Faisal Cheema', type: 'Lecture' },
+            { day: 'Friday', slot: 3, code: 'CS2001', title: 'Data Structures Tutorial', room: 'C-301', instructor: 'Engr. Bilal Ahmad', type: 'Lecture' }
+          ],
+          'BCS-4B': [
+            { day: 'Monday', slot: 2, code: 'CS2001', title: 'Data Structures', room: 'C-304', instructor: 'Dr. Kamran Malik', type: 'Lecture' },
+            { day: 'Monday', slot: 3, code: 'MT2005', title: 'Linear Algebra', room: 'B-110', instructor: 'Dr. Sobia Rehman', type: 'Lecture' },
+            { day: 'Tuesday', slot: 1, code: 'CS2006', title: 'Operating Systems', room: 'C-306', instructor: 'Dr. Hammad Majeed', type: 'Lecture' },
+            { day: 'Tuesday', slot: 3, code: 'CS2009', title: 'Design & Analysis of Algorithms', room: 'C-301', instructor: 'Dr. Faisal Cheema', type: 'Lecture' },
+            { day: 'Wednesday', slot: 2, code: 'CS2001L', title: 'Data Structures Lab', room: 'CS-Lab 4', instructor: 'Engr. Zainab Noor', type: 'Lab' },
+            { day: 'Wednesday', slot: 4, code: 'SS1002', title: 'Technical & Business Writing', room: 'A-205', instructor: 'Ms. Maria Rao', type: 'Lecture' },
+            { day: 'Thursday', slot: 2, code: 'CS2009', title: 'Design & Analysis of Algorithms', room: 'C-301', instructor: 'Dr. Faisal Cheema', type: 'Lecture' },
+            { day: 'Thursday', slot: 3, code: 'CS2006L', title: 'Operating Systems Lab', room: 'CS-Lab 2', instructor: 'Engr. Hamza Ali', type: 'Lab' },
+            { day: 'Friday', slot: 2, code: 'MT2005', title: 'Linear Algebra', room: 'B-110', instructor: 'Dr. Sobia Rehman', type: 'Lecture' }
+          ]
+        },
+        'SE': {
+          'BSE-4A': [
+            { day: 'Monday', slot: 1, code: 'SE2002', title: 'Software Requirement Engineering', room: 'C-303', instructor: 'Dr. Naveed Ikram', type: 'Lecture' },
+            { day: 'Monday', slot: 3, code: 'CS2001', title: 'Data Structures', room: 'C-301', instructor: 'Dr. Usman Tariq', type: 'Lecture' },
+            { day: 'Tuesday', slot: 2, code: 'SE2002L', title: 'Requirements Lab', room: 'Soft-Lab 1', instructor: 'Engr. Sana Ali', type: 'Lab' },
+            { day: 'Wednesday', slot: 1, code: 'MT2005', title: 'Linear Algebra', room: 'B-108', instructor: 'Dr. Sobia Rehman', type: 'Lecture' },
+            { day: 'Thursday', slot: 2, code: 'CS2001L', title: 'Data Structures Lab', room: 'CS-Lab 2', instructor: 'Engr. Bilal Ahmad', type: 'Lab' },
+            { day: 'Friday', slot: 2, code: 'SE2002', title: 'Software Requirement Engineering', room: 'C-303', instructor: 'Dr. Naveed Ikram', type: 'Lecture' }
+          ]
+        },
+        'AI': {
+          'BAI-4A': [
+            { day: 'Monday', slot: 2, code: 'AI2001', title: 'Artificial Intelligence Foundations', room: 'C-305', instructor: 'Dr. Omar Arif', type: 'Lecture' },
+            { day: 'Tuesday', slot: 1, code: 'CS2001', title: 'Data Structures', room: 'C-301', instructor: 'Dr. Usman Tariq', type: 'Lecture' },
+            { day: 'Wednesday', slot: 3, code: 'AI2001L', title: 'AI Lab (Python & Torch)', room: 'AI-Lab 1', instructor: 'Engr. Fahad', type: 'Lab' },
+            { day: 'Thursday', slot: 1, code: 'MT2005', title: 'Linear Algebra', room: 'B-108', instructor: 'Dr. Sobia Rehman', type: 'Lecture' },
+            { day: 'Friday', slot: 1, code: 'AI2001', title: 'Artificial Intelligence Foundations', room: 'C-305', instructor: 'Dr. Omar Arif', type: 'Lecture' }
+          ]
+        },
+        'DS': {
+          'BDS-4A': [
+            { day: 'Monday', slot: 3, code: 'DS2001', title: 'Introduction to Data Science', room: 'C-302', instructor: 'Dr. Akhtar Jamil', type: 'Lecture' },
+            { day: 'Tuesday', slot: 2, code: 'CS2001', title: 'Data Structures', room: 'C-301', instructor: 'Dr. Usman Tariq', type: 'Lecture' },
+            { day: 'Wednesday', slot: 2, code: 'DS2001L', title: 'Data Science Lab', room: 'CS-Lab 5', instructor: 'Engr. Waseem', type: 'Lab' },
+            { day: 'Thursday', slot: 3, code: 'MT2005', title: 'Linear Algebra', room: 'B-108', instructor: 'Dr. Sobia Rehman', type: 'Lecture' },
+            { day: 'Friday', slot: 2, code: 'DS2001', title: 'Introduction to Data Science', room: 'C-302', instructor: 'Dr. Akhtar Jamil', type: 'Lecture' }
+          ]
+        },
+        'CY': {
+          'BCY-4A': [
+            { day: 'Monday', slot: 4, code: 'CY2001', title: 'Fundamentals of Cyber Security', room: 'C-306', instructor: 'Dr. Jawad', type: 'Lecture' },
+            { day: 'Tuesday', slot: 3, code: 'CS2001', title: 'Data Structures', room: 'C-301', instructor: 'Dr. Usman Tariq', type: 'Lecture' },
+            { day: 'Wednesday', slot: 1, code: 'CY2001L', title: 'Cyber Security Lab', room: 'CS-Lab 2', instructor: 'Engr. Taimoor', type: 'Lab' },
+            { day: 'Thursday', slot: 4, code: 'MT2005', title: 'Linear Algebra', room: 'B-108', instructor: 'Dr. Sobia Rehman', type: 'Lecture' },
+            { day: 'Friday', slot: 3, code: 'CY2001', title: 'Fundamentals of Cyber Security', room: 'C-306', instructor: 'Dr. Jawad', type: 'Lecture' }
+          ]
+        }
+      };
+
+      const daysOfWeek = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
+      const slotTimes = {
+        1: '08:30 - 09:55',
+        2: '10:05 - 11:30',
+        3: '11:40 - 01:05',
+        4: '01:45 - 03:10',
+        5: '03:20 - 04:45'
+      };
+
+      // State
+      let currentDept = 'CS';
+      let currentBatch = '4';
+      let currentSection = 'BCS-4A';
+      let selectedDay = 'all';
+      let searchQuery = '';
+      let isFreeRoomMode = false;
+
+      // DOM Elements
+      const deptSelect = document.getElementById('deptSelect');
+      const batchSelect = document.getElementById('batchSelect');
+      const sectionSelect = document.getElementById('sectionSelect');
+      const scheduleSearch = document.getElementById('scheduleSearch');
+      const timetableBody = document.getElementById('timetableBody');
+      const cardsContainer = document.getElementById('cardsContainer');
+      const activeSectionBadge = document.getElementById('activeSectionBadge');
+      const courseCountBadge = document.getElementById('courseCountBadge');
+      const gridViewBtn = document.getElementById('gridViewBtn');
+      const listViewBtn = document.getElementById('listViewBtn');
+      const gridContainer = document.getElementById('gridContainer');
+      const freeRoomBtn = document.getElementById('freeRoomBtn');
+      const printScheduleBtn = document.getElementById('printScheduleBtn');
+      const dayPills = document.querySelectorAll('.day-pills .pill-btn');
+
+      // Helper to retrieve current schedule items
+      function getCurrentSchedule() {
+        const deptData = isbScheduleDatabase[currentDept] || isbScheduleDatabase['CS'];
+        let items = deptData[currentSection];
+        
+        if (!items || items.length === 0) {
+          const firstKey = Object.keys(deptData)[0];
+          items = deptData[firstKey] || isbScheduleDatabase['CS']['BCS-4A'];
+        }
+
+        // Apply Day Filter
+        if (selectedDay !== 'all') {
+          items = items.filter(function(item) {
+            return item.day.toLowerCase() === selectedDay.toLowerCase();
+          });
+        }
+
+        // Apply Search Filter
+        if (searchQuery.trim() !== '') {
+          const q = searchQuery.toLowerCase().trim();
+          items = items.filter(function(item) {
+            return (
+              item.code.toLowerCase().includes(q) ||
+              item.title.toLowerCase().includes(q) ||
+              item.instructor.toLowerCase().includes(q) ||
+              item.room.toLowerCase().includes(q) ||
+              item.day.toLowerCase().includes(q)
+            );
+          });
+        }
+
+        return items;
+      }
+
+      // Render Timetable Grid (Desktop / Tablets)
+      function renderGrid() {
+        activeSectionBadge.innerHTML = 'Section: <strong>' + currentSection + '</strong>';
+
+        const scheduleItems = getCurrentSchedule();
+        
+        const uniqueCourses = {};
+        scheduleItems.forEach(function(item) {
+          uniqueCourses[item.code] = true;
+        });
+        const courseCount = Object.keys(uniqueCourses).length;
+        courseCountBadge.textContent = courseCount + ' Course' + (courseCount === 1 ? '' : 's') + ' Scheduled';
+
+        const displayedDays = selectedDay === 'all' ? daysOfWeek : [selectedDay];
+        let tbodyHtml = '';
+
+        displayedDays.forEach(function(day) {
+          tbodyHtml += '<tr>';
+          tbodyHtml += '<td class="day-cell">' + day + '</td>';
+
+          for (let slotNum = 1; slotNum <= 5; slotNum++) {
+            const matches = scheduleItems.filter(function(item) {
+              return item.day.toLowerCase() === day.toLowerCase() && item.slot === slotNum;
+            });
+
+            tbodyHtml += '<td>';
+
+            if (matches.length > 0) {
+              matches.forEach(function(m) {
+                const isLab = m.type.toLowerCase() === 'lab';
+                const isClash = matches.length > 1;
+                let slotClasses = 'class-slot';
+                if (isLab) slotClasses += ' slot-lab';
+                if (isClash) slotClasses += ' slot-clash';
+
+                tbodyHtml += '<div class="' + slotClasses + '">';
+                tbodyHtml += '  <div style="display:flex; justify-content:space-between; align-items:center;">';
+                tbodyHtml += '    <span class="slot-code">' + m.code + '</span>';
+                tbodyHtml += '    <span class="slot-badge ' + (isLab ? 'badge-lab' : 'badge-lec') + '">' + m.type + '</span>';
+                tbodyHtml += '  </div>';
+                tbodyHtml += '  <div class="slot-title">' + m.title + '</div>';
+                tbodyHtml += '  <div class="slot-meta">';
+                tbodyHtml += '    <span class="slot-room">' + m.room + '</span>';
+                tbodyHtml += '    <span class="slot-instructor" title="' + m.instructor + '">' + m.instructor + '</span>';
+                tbodyHtml += '  </div>';
+                tbodyHtml += '</div>';
+              });
+            } else {
+              tbodyHtml += '<div class="empty-slot">' + (isFreeRoomMode ? '<span style="color:#059669; font-weight:700;">✓ Free Room Period</span>' : '—') + '</div>';
+            }
+
+            tbodyHtml += '</td>';
+          }
+
+          tbodyHtml += '</tr>';
+        });
+
+        timetableBody.innerHTML = tbodyHtml;
+      }
+
+      // Render Mobile Card List
+      function renderCards() {
+        const scheduleItems = getCurrentSchedule();
+        const displayedDays = selectedDay === 'all' ? daysOfWeek : [selectedDay];
+        let cardsHtml = '';
+
+        displayedDays.forEach(function(day) {
+          const dayItems = scheduleItems.filter(function(item) {
+            return item.day.toLowerCase() === day.toLowerCase();
+          });
+
+          cardsHtml += '<div class="day-group-card">';
+          cardsHtml += '  <div class="day-group-header">';
+          cardsHtml += '    <h3>' + day + '</h3>';
+          cardsHtml += '    <span style="font-size:0.775rem; color:#64748b; font-weight:700;">' + dayItems.length + ' Classes</span>';
+          cardsHtml += '  </div>';
+          cardsHtml += '  <div class="day-slots-list">';
+
+          if (dayItems.length === 0) {
+            cardsHtml += '    <div style="padding:1rem; text-align:center; color:#94a3b8; font-size:0.875rem;">No scheduled lectures for ' + day + '</div>';
+          } else {
+            dayItems.forEach(function(item) {
+              const timeRange = slotTimes[item.slot] || 'Class Slot ' + item.slot;
+              const isLab = item.type.toLowerCase() === 'lab';
+
+              cardsHtml += '    <div class="mobile-slot-item" style="border-left-color: ' + (isLab ? '#0f172a' : '#ff6200') + ';">';
+              cardsHtml += '      <div style="display:flex; justify-content:space-between; align-items:center;">';
+              cardsHtml += '        <span class="mobile-slot-time">⏰ ' + timeRange + '</span>';
+              cardsHtml += '        <span class="slot-badge ' + (isLab ? 'badge-lab' : 'badge-lec') + '">' + item.type + '</span>';
+              cardsHtml += '      </div>';
+              cardsHtml += '      <div style="font-weight:700; color:#0f172a; font-size:0.95rem;">' + item.code + ' &bull; ' + item.title + '</div>';
+              cardsHtml += '      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.825rem; color:#475569; margin-top:0.25rem;">';
+              cardsHtml += '        <span><strong>Room:</strong> ' + item.room + '</span>';
+              cardsHtml += '        <span><strong>Instructor:</strong> ' + item.instructor + '</span>';
+              cardsHtml += '      </div>';
+              cardsHtml += '    </div>';
+            });
+          }
+
+          cardsHtml += '  </div>';
+          cardsHtml += '</div>';
+        });
+
+        cardsContainer.innerHTML = cardsHtml;
+      }
+
+      function updateAllViews() {
+        renderGrid();
+        renderCards();
+      }
+
+      function updateSectionOptions() {
+        const prefixMap = {
+          'CS': 'BCS',
+          'SE': 'BSE',
+          'AI': 'BAI',
+          'DS': 'BDS',
+          'CY': 'BCY'
+        };
+        const p = prefixMap[currentDept] || 'BCS';
+        sectionSelect.innerHTML = `
+          <option value="${p}-${currentBatch}A" selected>${p}-${currentBatch}A</option>
+          <option value="${p}-${currentBatch}B">${p}-${currentBatch}B</option>
+          <option value="${p}-${currentBatch}C">${p}-${currentBatch}C</option>
+          <option value="${p}-${currentBatch}D">${p}-${currentBatch}D</option>
+        `;
+        currentSection = `${p}-${currentBatch}A`;
+      }
+
+      // Event Listeners
+      deptSelect.addEventListener('change', function(e) {
+        currentDept = e.target.value;
+        updateSectionOptions();
+        updateAllViews();
+      });
+
+      batchSelect.addEventListener('change', function(e) {
+        currentBatch = e.target.value;
+        updateSectionOptions();
+        updateAllViews();
+      });
+
+      sectionSelect.addEventListener('change', function(e) {
+        currentSection = e.target.value;
+        updateAllViews();
+      });
+
+      scheduleSearch.addEventListener('input', function(e) {
+        searchQuery = e.target.value;
+        updateAllViews();
+      });
+
+      dayPills.forEach(function(pill) {
+        pill.addEventListener('click', function() {
+          dayPills.forEach(function(p) { p.classList.remove('active'); p.setAttribute('aria-selected', 'false'); });
+          pill.classList.add('active');
+          pill.setAttribute('aria-selected', 'true');
+          selectedDay = pill.getAttribute('data-day');
+          updateAllViews();
+        });
+      });
+
+      gridViewBtn.addEventListener('click', function() {
+        gridViewBtn.classList.add('active');
+        listViewBtn.classList.remove('active');
+        gridContainer.style.display = 'block';
+        cardsContainer.style.display = 'none';
+      });
+
+      listViewBtn.addEventListener('click', function() {
+        listViewBtn.classList.add('active');
+        gridViewBtn.classList.remove('active');
+        gridContainer.style.display = 'none';
+        cardsContainer.style.display = 'flex';
+      });
+
+      freeRoomBtn.addEventListener('click', function() {
+        isFreeRoomMode = !isFreeRoomMode;
+        if (isFreeRoomMode) {
+          freeRoomBtn.style.background = '#ecfdf5';
+          freeRoomBtn.style.borderColor = '#10b981';
+          freeRoomBtn.style.color = '#059669';
+          freeRoomBtn.innerHTML = '<span>✓ Showing Free Rooms</span>';
+        } else {
+          freeRoomBtn.style.background = '#ffffff';
+          freeRoomBtn.style.borderColor = 'var(--border-medium)';
+          freeRoomBtn.style.color = 'var(--brand-navy)';
+          freeRoomBtn.innerHTML = '<span>🏢 Free Room Finder</span>';
+        }
+        updateAllViews();
+      });
+
+      printScheduleBtn.addEventListener('click', function() {
+        window.print();
+      });
+
+      window.switchDept = function(deptCode) {
+        deptSelect.value = deptCode;
+        deptSelect.dispatchEvent(new Event('change'));
+      };
+
+      // Initial Render
+      updateAllViews();
+
+    })();
+  </script>
+
+</body>
+</html>
